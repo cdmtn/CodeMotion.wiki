@@ -7,7 +7,9 @@ On this page, you’ll find a brief introduction to creating your own extensions
 
 > [!IMPORTANT]
 > Before working with extensions, go to Tools -> Appearance. Locate “Developer mode” and enable it. Once you've done that, the Debugger Window will become available, displaying all extension logs.
+<img width="500px" height="100%" alt="Frame 1 (2)" src="https://github.com/user-attachments/assets/137c3654-1da4-449b-b183-0ddeccd1b336" />
 
+<br><br>
 Let's start by looking at how to properly create and track your extension. First, navigate to the project folder (root) and create an "extensions" folder there:
 
 <img width="400px" height="100%" alt="Frame 1 (1)" src="https://github.com/user-attachments/assets/987170c4-b408-4614-8ea9-484d8a484688" />
