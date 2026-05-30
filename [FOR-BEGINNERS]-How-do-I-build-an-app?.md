@@ -18,7 +18,7 @@ Next, step by step:
 - Create a folder anywhere you’d like to run CodeMotion
 - Open the terminal and type: `cd` followed by the path to your folder
 - Next, clone the repository using the command: `git clone https://github.com/cdmtn-dev/codemotion-ide.git`
-- Make sure you are inside the folder containing the source files. You can tell this is the case if the folder contains files such as `package.json` and `main.js`
+- Make sure you are inside the folder containing the source files. You can tell this is the case if the folder contains files such as `package.json` and `package-lock.json`
 - Next, install all dependencies using the command: `npm install`
 - After installing the dependencies, you can run the program: `npm start`
 
