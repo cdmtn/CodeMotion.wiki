@@ -28,13 +28,8 @@ Next, you don’t need to enter your extension’s name anywhere—you just need
     "dependencies": {},
     "icon": "icon.png",
     "permissions": [
-        "editor.onChange",
-        "editor.onClick",
-        "editor.language.register",
-        "editor.hl.getRules",
-        "editor.docs.register",
-        "tools.regex.gen"
-    ]
+        "events.onFileOpened"
+     ]
 }
 ```
 
@@ -53,8 +48,10 @@ Breakdown of each line:
 - `icon`: accepts only PNG/SVG files
 - `permissions`: Permissions that the extension can use to extend its functionality. Each feature requires specific permissions, and the debugger window indicates which permissions the extension uses.
 
-THAT'S IT! You've created your own extension from scratch. Now, if you've done everything correctly and included this minimal example in your `execFile`, you'll see the result in the debugger window:
+THAT'S IT! You've created your own extension from scratch. Now, if you've done everything correctly and included this minimal example in your `main`, you'll see the result in the debugger window when you open some file in IDE:
 ```javascript
-console.log(`Hello from ${APP.name}!`)
+app.events.onFileOpened(() => {
+ console.log(`Hello from ${app.name}!`)
+})
 ```
 <img width="756" height="154" alt="image" src="https://github.com/user-attachments/assets/4ea5f3c0-bc0f-4709-be18-f6ab17f6b66c" />
