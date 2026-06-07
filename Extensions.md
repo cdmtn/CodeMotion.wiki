@@ -25,10 +25,13 @@ Next, you don’t need to enter your extension’s name anywhere—you just need
     "description": "This is my personal cool extension for CodeMotion IDE!",
     "version": "1.0",
     "main": "index",
-    "dependencies": {},
     "icon": "icon.png",
     "permissions": [
         "events.onFileOpened"
+     ],
+
+    "activeOn": [
+        "load"
      ]
 }
 ```
@@ -39,19 +42,12 @@ Breakdown of each line:
 - `description`: This description will appear in the list of extensions
 - `version`: Extension version
 - `main`: Refers to the full path to the .js file inside the extension folder
-- `dependencies`: This line helps you understand which extension_modules you should include. The modules immediately execute the internal JavaScript file and load the `permissions`. Here's an example of how to include the @google-design demo module:
-```json
-"dependencies": {
-  "@google-design": "1.0.0"
-},
-```
 - `icon`: accepts only PNG/SVG files
 - `permissions`: Permissions that the extension can use to extend its functionality. Each feature requires specific permissions, and the debugger window indicates which permissions the extension uses.
+- `activeOn`: A list of conditions under which the extension will be activated. See here for the full list of conditions
 
-THAT'S IT! You've created your own extension from scratch. Now, if you've done everything correctly and included this minimal example in your `main`, you'll see the result in the debugger window when you open some file in IDE:
+THAT'S IT! You've created your own extension from scratch. Now, if you've done everything correctly and included this minimal example in your `main`, you'll see the result in the debugger window:
 ```javascript
-app.events.onFileOpened(() => {
- console.log(`Hello from ${app.name}!`)
-})
+console.log(`Hello from ${app.name}!`)
 ```
 <img width="756" height="154" alt="image" src="https://github.com/user-attachments/assets/4ea5f3c0-bc0f-4709-be18-f6ab17f6b66c" />
