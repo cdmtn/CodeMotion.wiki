@@ -60,7 +60,7 @@ Let’s look at an example that lets you create documentation just like the scre
 ```
 
 As you can see, you’ve created a `struct` field and declared the following inside it:
-- `type` - Type. Specifies the type and sets the syntax highlighting. See the list of available types here
+- `type` - Type. Specifies the type and sets the syntax highlighting. See the list of available types [here](https://github.com/cdmtn-dev/codemotion-ide/wiki/%5BEXTENSIONS%5D-On%E2%80%90hover-documentation-types)
 - `description` - Description. Explains what it is for and where
 - `example` - Formatted example. Here you can enter the code example on a single line, but you can use `\n` and `\t` for new lines and tabs (Optional; can be left blank)
 - `sources` - Can be links to additional documentation (Optional; can be left blank)
