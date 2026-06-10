@@ -177,6 +177,25 @@ const h = await app.http.request(
 - `headers` - Response headers
 - `data` - Text or JSON from the requested URL
 
+### `audio.play`
+
+Allows for limited audio playback
+
+```js
+// plays audio from {extension_name}/sound.mp3
+app.audio.play("sound.mp3", {
+    speed: 999,
+    volume: 2
+})
+```
+
+Restrictions:
+- `volume` - must be at least 0.2 and no more than 0.8. Default value: 0.2
+- `speed` - must be at least 0.5 and no more than 4. Default value: 1
+- Audio duration must not exceed 30 seconds
+
+If any of these restrictions are violated, the value is reset to the default
+
 ## JS
 Extensions run in a VM, so your access to standard JavaScript functions is limited. However, you can enable them here
 
