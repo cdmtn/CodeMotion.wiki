@@ -73,7 +73,7 @@ To make things easier to understand later, here is a simple example of syntax hi
 }
 ```
 
-# All properties for rules
+# Syntax properties
 
 ### `syntax.keyword` `array`
 Anything you enter in this array will be highlighted as a keyword. This is useful for operators and other keywords.
@@ -159,7 +159,38 @@ Anything that is added to the array is treated as a type
 "types": ["int", "string"]
 ```
 
-## Setting up your own syntax
+# Autocomplete properties
+
+### `autocomplete.auto` `bool`
+If true, this enables default autocomplete features. For example, auto-closing of parentheses
+
+```json
+"auto": true
+```
+
+### `autocomplete.keywords` `array`
+Custom, unique autocomplete suggestions. Similar to snippets in Visual Studio Code. Let’s look at a simple example:
+
+```json
+"keywords":[
+    {
+        "prefix": "func",
+        "body": [
+            "func ${0:foo}() {",
+            "\t${1}",
+            "}"
+        ],
+        "description": "Function definition"
+    }
+]
+```
+
+Explanation:
+- `prefix` - What everything starts with. As soon as you type this word into the editor, it will suggest the completion
+- `body` - The completion itself. Here you can use `\n` for line breaks and `\t` for tabs. At the location of `${0:foo}` or `${1}`, you will be prompted for input; however, in the case of `${0}`, the input is predefined but still editable.
+- `description` - A description of the snippet. It will be displayed in the suggestions.
+
+# Setting up your own syntax
 To do this, you need to define `syntax.custom` and add your own rules to the array. Example:
 
 ```json
