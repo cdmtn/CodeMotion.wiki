@@ -131,9 +131,46 @@ If true, anything written in camelCase will be highlighted as a class
 "camelCaseAsClassname": true
 ```
 
-### `syntax.camelCaseAsClassname` `bool`
-If true, anything written in camelCase will be highlighted as a class
+### `syntax.defineFunctionKeyword` `string`
+Everything that follows this word is defined as a function
 
 ```json
-"camelCaseAsClassname": true
+"defineFunctionKeyword": "func"
 ```
+
+### `syntax.functionCalls` `regex`
+Anything that matches the regex is treated as a function call
+
+```json
+"functionCalls": "\\b\\w+(?=\\()"
+```
+
+### `syntax.defineClassKeyword` `string`
+Everything that follows this word is defined as a class
+
+```json
+"defineClassKeyword": "class"
+```
+
+### `syntax.types` `array`
+Anything that is added to the array is treated as a type
+
+```json
+"types": ["int", "string"]
+```
+
+## Setting up your own syntax
+To do this, you need to define `syntax.custom` and add your own rules to the array. Example:
+
+```json
+"custom": [
+    {
+        "regex": "@[A-Za-zА-Яа-яЁё_]+",
+        "type": ["string"]
+    }
+]
+```
+
+Breakdown:
+- `regex` - This is a regular expression that also appears in other parameters
+- `type` - Highlighting token. Determines the color of the text that matches the `regex`. [See the full list of tokens here](https://github.com/cdmtn-dev/codemotion-ide/wiki/%5BEXTENSIONS%5D-Tokens-list)
