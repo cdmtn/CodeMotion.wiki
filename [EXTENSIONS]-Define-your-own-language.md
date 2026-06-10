@@ -1,5 +1,5 @@
 # Welcome!
-This is a quick guide on how to use an extension to create your own language with custom highlighting and on-hover documentation
+This is a quick guide on how to use an extension to create your own language with custom highlighting
 
 ## Getting Started
 First, you’ll need to learn how to create your own extension. [You can find detailed instructions here](https://github.com/cdmtn-dev/codemotion-ide/wiki/%5BEXTENSIONS%5D-Introduction)
