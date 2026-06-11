@@ -30,7 +30,7 @@ Next, step by step:
 What if the following message appears when you launch the app:
 `Electron failed to install correctly, please delete node_modules/electron and try installing again`
 or 
-`ncaught Error: ENOENT: no such file or directory, open '/path.txt'`?
+`Uncaught Error: ENOENT: no such file or directory, open '/path.txt'`?
 
 Well, this issue is due to an incorrect installation. But it’s not your fault - it's npm or Node's. Here’s what you can try:
 
