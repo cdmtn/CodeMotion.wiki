@@ -24,3 +24,26 @@ Next, step by step:
 
 > [!NOTE]
 > If you want to run the program in daemon mode, run `npm start -- --d`
+
+## What if...
+
+What if the following message appears when you launch the app:
+`Electron failed to install correctly, please delete node_modules/electron and try installing again`
+or 
+`ncaught Error: ENOENT: no such file or directory, open '/path.txt'`?
+
+Well, this issue is due to an incorrect installation. But it’s not your fault - it's npm or Node's. Here’s what you can try:
+
+1. Reinstall Electron
+
+   `npm remove electron`<br>
+   `npm install electron --save-dev`
+
+2. Remove node_modules and package-lock and recache
+You can completely delete the folder containing the Node modules and package-lock.json, and clear the cache by running these commands:
+
+   `rm -rf node_modules packge-lock.json` (or `rm -r`)<br>
+   `npm cache clean --force`<br>
+   `npm install`
+
+If none of this helped, I recommend contacting me so we can figure out the problem and find an alternative solution: [my Telegram](https://t.me/mtn_cd)
