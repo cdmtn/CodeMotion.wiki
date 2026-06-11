@@ -23,7 +23,7 @@ Next, step by step:
 - After installing the dependencies, you can run the program: `npm start`
 
 > [!NOTE]
-> If you want to run the program in daemon mode, run `npm start -- --d`
+> If you want to run the program in dev mode, run `npm start -- --d`
 
 ## What if...
 
