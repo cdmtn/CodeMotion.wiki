@@ -196,6 +196,19 @@ Restrictions:
 
 If any of these restrictions are violated, the value is reset to the default
 
+### `localization.register`
+
+Allows you to register a language (localization) without adding a file to the program itself
+
+```js
+// looks for the path loc/de.json inside the folder with the extension
+app.localization.register("de", "loc/de")
+```
+
+Arguments:
+- The first argument is the language ID, which, according to the standard, must be in abbreviated form. Example: English = en
+- The second argument is the path to the localization file
+
 ## JS
 Extensions run in a VM, so your access to standard JavaScript functions is limited. However, you can enable them here
 
