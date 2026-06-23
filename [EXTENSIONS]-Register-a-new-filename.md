@@ -1,6 +1,6 @@
 ## Welcome!
 
-This is a brief guide on how to associate a file extension with a specific program
+This is a quick guide on how to register a filename and assign unique properties to it
 
 ## package.json
 
