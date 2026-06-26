@@ -217,3 +217,42 @@ Extensions run in a VM, so your access to standard JavaScript functions is limit
 ### `js.setInterval`
 ### `js.setTimeout`
 
+## UI
+
+This permission allows you to interact dynamically with the app's UI. You can add your own custom elements and interact with them.
+When an element is created, it is placed in a special container; each extension has its own container, which is isolated from the general UI. At the same time, the creation process returns methods for interaction. Each object has a limited but predefined list of arguments (some may have none, while others may have more).
+
+Let's take a practical look at this. Here's how to create an image, for example:
+```javascript
+const el = app.ui.createElement("image")
+```
+
+Default methods:
+- on - Allows you to track events for an object
+```javascript
+el.on("mouseenter", () => {
+    console.log("Hovered!")
+})
+```
+- setSize - Allows you to set the size
+```javascript
+el.setSize({
+    width: 100, // 100px
+    height: 100
+})
+```
+- setPosition - Allows you to set the position
+```javascript
+el.setPosition({
+    bottom: 15,
+    right: 15
+})
+```
+
+### Some objects have unique additional methods:
+
+#### image
+- src - Allows you to upload a local GIF, PNG, or JPEG image
+```javascript
+el.src("media/somegif.gif")
+```
