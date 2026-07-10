@@ -79,7 +79,14 @@ To make things easier to understand later, here is a simple example of syntax hi
 Anything you enter in this array will be highlighted as a keyword. This is useful for operators and other keywords.
 
 ```json
-"keywords": ["import", "await"]
+"keywords": ["import", "let"]
+```
+
+### `syntax.operators` `array`
+Anything you enter in this array will be highlighted as a operator.
+
+```json
+"keywords": ["typeof", "await"]
 ```
 
 ### `syntax.string` `regex`
@@ -145,7 +152,14 @@ Anything that matches the regex is treated as a function call
 "functionCalls": "\\b\\w+(?=\\()"
 ```
 
-### `syntax.defineClassKeyword` `string`
+### `syntax.characters` `regex`
+Anything that matches this regex will be highlighted as a character
+
+```json
+"characters": "::|\\.\\.\\.|&|\\|"
+```
+
+### `syntax.defineClassKeyword` `array`
 Everything that follows this word is defined as a class
 
 ```json
@@ -205,3 +219,6 @@ To do this, you need to define `syntax.custom` and add your own rules to the arr
 Breakdown:
 - `regex` - This is a regular expression that also appears in other parameters
 - `type` - Highlighting token. Determines the color of the text that matches the `regex`. [See the full list of tokens here](https://github.com/cdmtn-dev/codemotion-ide/wiki/%5BEXTENSIONS%5D-Tokens-list)
+
+### `syntax.states` `object`
+There is no documentation yet...
